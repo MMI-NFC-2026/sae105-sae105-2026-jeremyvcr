@@ -1,14 +1,18 @@
 # SAÉ 105 — Produire un site web
 
 <!-- kit:debut -->
-*Ce bloc est rempli par l’enseignant avant le début de la SAÉ.*
+**Kit n° 45** · client « Dévers » · charte « Contrasté énergique »
+
+- **Ton défi** : texte sur image — accroche plein cadre, contraste garanti sur toute la photo (fonds superposés : linear-gradient + url()).
+- **Ta maquette** : https://www.figma.com/design/m1s0b0WURWrfM832gp3oTC
+- **Dans ce dépôt** : `CONTENU.md` (les textes des sept pages), `medias/` (les photos), `CREDITS.md` (les crédits à reprendre dans les mentions légales).
 <!-- kit:fin -->
 
 ## Moi
 
-- **Nom** :
-- **Groupe** :
+- **Nom** : Jeremy VICAIRE
+- **Groupe** : Gr A2
 - **URL du site** :
-- **URL Figma** :
+- **URL Figma** : https://www.figma.com/design/m1s0b0WURWrfM832gp3oTC
 
 Les quatre champs sont obligatoires. Complète l’adresse de ton site dès ta première mise en ligne.
