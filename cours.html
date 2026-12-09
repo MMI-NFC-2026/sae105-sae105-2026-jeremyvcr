@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dévers — Les cours</title>
+</head>
+
+<body>
+
+    <header class="header">
+        <a class="header__logo" href="index.html">Dévers</a>
+
+        <nav class="header__nav" aria-label="Navigation principale">
+            <ul class="header__list">
+                <li><a href="cours.html">Les cours</a></li>
+                <li><a href="l-association.html">L’association</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="mentions-legales.html">Mentions légales</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <nav class="breadcrumb" aria-label="Fil d’Ariane">
+            <ol class="breadcrumb__list">
+                <li><a href="index.html">Accueil</a></li>
+                <li aria-current="page">Les cours</li>
+            </ol>
+        </nav>
+
+        <h1 class="page-title">Les cours</h1>
+
+        <p class="page-intro">
+            Tous les cours sont encadrés par un moniteur diplômé d’État. Le prix comprend le matériel : seuls les
+            chaussons sont à prévoir, et ils se louent sur place.
+        </p>
+        <form class="filters">
+            <fieldset class="filters__group">
+                <legend>Filtrer les cours</legend>
+
+                <label for="public">Public</label>
+                <select name="public" id="public">
+                    <option value="tous">Tous</option>
+                    <option value="enfants">Enfants</option>
+                    <option value="ados">Ados</option>
+                    <option value="adultes">Adultes</option>
+                    <option value="familles">Familles</option>
+                </select>
+
+                <label for="niveau">Niveau</label>
+                <select name="niveau" id="niveau">
+                    <option value="tous">Tous</option>
+                    <option value="decouverte">Découverte</option>
+                    <option value="progression">Progression</option>
+                    <option value="perfectionnement">Perfectionnement</option>
+                </select>
+
+                <button class="filters__button" type="submit">Filtrer</button>
+            </fieldset>
+        </form>
+
+        <p class="courses__count">6 cours cette saison</p>
+        <div class="courses__list">
+            <article class="course-card">
+                <img class="course-card__image" src="medias/item-1-petits-grimpeurs.webp"
+                    alt="Un enfant sur un mur d’escalade" loading="lazy">
+
+                <p class="course-card__level">Découverte</p>
+
+                <h2 class="course-card__title">
+                    <a href="petits-grimpeurs.html">Petits grimpeurs</a>
+                </h2>
+
+                <p class="course-card__schedule">Mercredi · 14 h – 15 h 30</p>
+                <p class="course-card__public">6 à 11 ans</p>
+            </article>
+            <article class="course-card">
+                <img class="course-card__image" src="medias/item-2-ados-en-bloc.webp"
+                    alt="Un adolescent en plein mouvement sur un bloc" loading="lazy">
+
+                <p class="course-card__level">Progression</p>
+
+                <h2 class="course-card__title">Ados en bloc</h2>
+
+                <p class="course-card__schedule">Mercredi · 16 h – 18 h</p>
+                <p class="course-card__public">12 à 17 ans</p>
+            </article>
+
+            <article class="course-card">
+                <img class="course-card__image" src="medias/item-3-premiers-pas-adultes.webp"
+                    alt="Un adulte qui débute, un moniteur à côté" loading="lazy">
+
+                <p class="course-card__level">Découverte</p>
+
+                <h2 class="course-card__title">Premiers pas adultes</h2>
+
+                <p class="course-card__schedule">Mardi · 19 h – 20 h 30</p>
+                <p class="course-card__public">Adultes débutants</p>
+            </article>
+
+            <article class="course-card">
+                <img class="course-card__image" src="medias/item-4-technique-et-lecture-de-bloc.webp"
+                    alt="Une grimpeuse sous un mur en dévers" loading="lazy">
+
+                <p class="course-card__level">Progression</p>
+
+                <h2 class="course-card__title">
+                    <a href="technique-lecture-bloc.html">Technique et lecture de bloc</a>
+                </h2>
+
+                <p class="course-card__schedule">Jeudi · 19 h – 21 h</p>
+                <p class="course-card__public">Adultes</p>
+            </article>
+            <article class="course-card">
+                <img class="course-card__image" src="medias/item-5-entrainement-competition.webp"
+                    alt="Un grimpeur suspendu par les doigts" loading="lazy">
+
+                <p class="course-card__level">Perfectionnement</p>
+
+                <h2 class="course-card__title">Entraînement compétition</h2>
+
+                <p class="course-card__schedule">Lundi · 18 h – 20 h</p>
+                <p class="course-card__public">Dès 14 ans, sur sélection</p>
+            </article>
+            <article class="course-card">
+                <img class="course-card__image" src="medias/item-6-grimpe-en-famille.webp"
+                    alt="Un parent et un enfant au pied d’un mur" loading="lazy">
+
+                <p class="course-card__level">Découverte</p>
+
+                <h2 class="course-card__title">Grimpe en famille</h2>
+
+                <p class="course-card__schedule">Samedi · 10 h – 11 h 30</p>
+                <p class="course-card__public">Un adulte et un enfant dès 4 ans</p>
+            </article>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <a class="footer__logo" href="index.html">Dévers</a>
+
+        <p class="footer__description">Salle d’escalade associative</p>
+
+        <address class="footer__address">
+            18 rue de la Halle, 25200 Grand-Charmont
+        </address>
+
+        <p class="footer__hours">
+            du lundi au vendredi, 17 h – 22 h · samedi et dimanche, 10 h – 19 h
+        </p>
+        <div class="footer__contact">
+            <a href="mailto:salut@devers-escalade.fr">salut@devers-escalade.fr</a>
+            <a href="tel:+33353010077">03 53 01 00 77</a>
+        </div>
+
+        <nav class="footer__nav" aria-label="Navigation de pied de page">
+            <ul class="footer__list">
+                <li><a href="cours.html">Les cours</a></li>
+                <li><a href="l-association.html">L’association</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="mentions-legales.html">Mentions légales</a></li>
+            </ul>
+        </nav>
+
+        <p class="footer__copyright">© 2027 Dévers — association loi 1901</p>
+
+    </footer>
+
+</body>
+
+</html>
