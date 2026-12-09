@@ -162,3 +162,117 @@ button {
     outline: 3px solid var(--validation);
     outline-offset: 3px;
 }
+/* ChatGPT GPT-6.2 : "Alors il faut faire quoi ?" */
+/* En-tête — mobile first */
+
+.header {
+    display: flex;
+    align-items: center;
+    min-height: 64px;
+    padding: var(--espace-0) var(--espace-12)
+        var(--espace-0) var(--espace-20);
+    background-color: var(--surface);
+    border-bottom: var(--bordure-fine) solid var(--texte);
+}
+
+.header__logo {
+    display: flex;
+    align-items: center;
+    min-height: var(--taille-tactile);
+    width: 81px;
+}
+
+.header__logo img {
+    width: 100%;
+    height: auto;
+}
+
+.header__burger {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    border: none;
+    background-color: transparent;
+    color: var(--texte);
+    font-size: 24px;
+}
+
+/* Navigation mobile */
+
+.header__nav {
+    position: fixed;
+    inset: 64px 0 auto;
+    width: 100%;
+    max-height: calc(100dvh - 64px);
+    overflow-y: auto;
+    margin: 0;
+    padding: var(--espace-20);
+    background-color: var(--surface);
+    border: none;
+    border-bottom: var(--bordure-epaisse) solid var(--texte);
+}
+
+.header__list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.header__list a {
+    display: flex;
+    align-items: center;
+    min-height: var(--taille-tactile);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.header__close {
+    min-height: var(--taille-tactile);
+    border: none;
+    background-color: var(--texte);
+    color: var(--surface);
+    padding: var(--espace-12) var(--espace-16);
+}
+/* ChatGPT GPT-6.2 — Prompt : "ok alors allons-y"
+   Animation du menu popover.
+   Source : https://developer.mozilla.org/fr/docs/Web/API/Popover_API/Using */
+
+/* Animation du menu */
+
+.header__nav[popover] {
+    opacity: 0;
+    transform: translateY(-8px);
+    transition:
+        opacity 200ms ease,
+        transform 200ms ease,
+        display 200ms allow-discrete,
+        overlay 200ms allow-discrete;
+}
+
+.header__nav:popover-open {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@starting-style {
+    .header__nav:popover-open {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+}
+
+/* Accessibilité : réduction des animations */
+
+@media (prefers-reduced-motion: reduce) {
+    .header__nav[popover] {
+        transition: none;
+    }
+}
+/* Bloquer le défilement lorsque le menu est ouvert */
+
+html:has(.header__nav:popover-open) {
+    overflow: hidden;
+}

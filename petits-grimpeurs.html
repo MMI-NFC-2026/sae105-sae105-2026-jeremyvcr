@@ -12,21 +12,32 @@
 <body>
 
     <header class="header">
-        <a class="header__logo" href="index.html">
-    <img src="medias/logos/logo-devers-header.svg" alt="Dévers — Accueil">
-</a>
 
-        <nav class="header__nav" aria-label="Navigation principale">
+        <a class="header__logo" href="index.html">
+            <img src="medias/logos/logo-devers-header.svg" alt="Dévers — Accueil">
+        </a>
+
+        <button class="header__burger" type="button" popovertarget="menu" aria-label="Ouvrir le menu">
+            <img src="medias/icones/menu.svg" alt="" width="24" height="24">
+        </button>
+
+        <nav class="header__nav" id="menu" popover aria-label="Navigation principale">
+
+            <button class="header__close" type="button" popovertarget="menu" popovertargetaction="hide">
+                Fermer
+            </button>
+
             <ul class="header__list">
+                <li><a href="index.html">Accueil</a></li>
                 <li><a href="cours.html">Les cours</a></li>
                 <li><a href="l-association.html">L’association</a></li>
                 <li><a href="contact.html">Contact</a></li>
                 <li><a href="mentions-legales.html">Mentions légales</a></li>
             </ul>
-        </nav>
-    </header>
 
-    <!-- Aide ChatGPT (GPT-6.2) : « Envoie moi tout le code entier de la page que jai juste a copier coller » — exemple de structure de fiche détaillée. -->
+        </nav>
+
+    </header>
 
     <main>
         <nav class="breadcrumb" aria-label="Fil d’Ariane">

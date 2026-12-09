@@ -12,18 +12,31 @@
 <body>
 
     <header class="header">
+
         <a class="header__logo" href="index.html">
             <img src="medias/logos/logo-devers-header.svg" alt="Dévers — Accueil">
         </a>
 
-        <nav class="header__nav" aria-label="Navigation principale">
+        <button class="header__burger" type="button" popovertarget="menu" aria-label="Ouvrir le menu">
+            <img src="medias/icones/menu.svg" alt="" width="24" height="24">
+        </button>
+
+        <nav class="header__nav" id="menu" popover aria-label="Navigation principale">
+
+            <button class="header__close" type="button" popovertarget="menu" popovertargetaction="hide">
+                Fermer
+            </button>
+
             <ul class="header__list">
+                <li><a href="index.html">Accueil</a></li>
                 <li><a href="cours.html">Les cours</a></li>
                 <li><a href="l-association.html">L’association</a></li>
                 <li><a href="contact.html">Contact</a></li>
                 <li><a href="mentions-legales.html">Mentions légales</a></li>
             </ul>
+
         </nav>
+
     </header>
 
     <!-- ChatGPT (GPT-6.2) : « envoie moi tout le code » — aide à la structuration HTML de la page association. -->

@@ -3,7 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
-<link rel="icon" type="image/svg+xml" href="medias/logos/favicon.svg">
+    <link rel="icon" type="image/svg+xml" href="medias/logos/favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dévers — Mentions légales</title>
     <link rel="stylesheet" href="css/style.css">
@@ -12,21 +12,32 @@
 <body>
 
     <header class="header">
-        <a class="header__logo" href="index.html">
-    <img src="medias/logos/logo-devers-header.svg" alt="Dévers — Accueil">
-</a>
 
-        <nav class="header__nav" aria-label="Navigation principale">
+        <a class="header__logo" href="index.html">
+            <img src="medias/logos/logo-devers-header.svg" alt="Dévers — Accueil">
+        </a>
+
+        <button class="header__burger" type="button" popovertarget="menu" aria-label="Ouvrir le menu">
+            <img src="medias/icones/menu.svg" alt="" width="24" height="24">
+        </button>
+
+        <nav class="header__nav" id="menu" popover aria-label="Navigation principale">
+
+            <button class="header__close" type="button" popovertarget="menu" popovertargetaction="hide">
+                Fermer
+            </button>
+
             <ul class="header__list">
+                <li><a href="index.html">Accueil</a></li>
                 <li><a href="cours.html">Les cours</a></li>
                 <li><a href="l-association.html">L’association</a></li>
                 <li><a href="contact.html">Contact</a></li>
                 <li><a href="mentions-legales.html">Mentions légales</a></li>
             </ul>
-        </nav>
-    </header>
 
-    <!-- ChatGPT (GPT-6.2) : « envoie moi tous le code » — structuration HTML des mentions légales. -->
+        </nav>
+
+    </header>
 
     <main>
         <nav class="breadcrumb" aria-label="Fil d’Ariane">
@@ -42,7 +53,8 @@
             <h2 class="legal__title">Éditeur du site</h2>
 
             <p class="legal__description">
-                Association Dévers, loi 1901, 18 rue de la Halle, 25200 Grand-Charmont. Directeur de la publication : Hugo Tisserand.
+                Association Dévers, loi 1901, 18 rue de la Halle, 25200 Grand-Charmont. Directeur de la publication :
+                Hugo Tisserand.
             </p>
         </section>
 
@@ -58,7 +70,8 @@
             <h2 class="legal__title">Données personnelles</h2>
 
             <p class="legal__description">
-                Les données du formulaire de contact servent uniquement à répondre à votre demande. Elles ne sont ni cédées ni conservées au-delà d’un an. Vous pouvez demander leur suppression à
+                Les données du formulaire de contact servent uniquement à répondre à votre demande. Elles ne sont ni
+                cédées ni conservées au-delà d’un an. Vous pouvez demander leur suppression à
                 <a href="mailto:salut@devers-escalade.fr">salut@devers-escalade.fr</a>.
             </p>
         </section>
@@ -72,7 +85,8 @@
 
             <ul class="legal__credits">
                 <li>
-                    Photographies : Yns Plt, Vitaly Gariev, Beta Boulders, Nathan Cima, Sabrina Wendl, Viktor Bystrov et Tofan Teodor —
+                    Photographies : Yns Plt, Vitaly Gariev, Beta Boulders, Nathan Cima, Sabrina Wendl, Viktor Bystrov et
+                    Tofan Teodor —
                     <a href="https://unsplash.com/">Unsplash</a>.
                 </li>
 
@@ -96,8 +110,8 @@
 
     <footer class="footer">
         <a class="footer__logo" href="index.html">
-    <img src="medias/logos/logo-devers-footer.svg" alt="Dévers — Accueil">
-</a>
+            <img src="medias/logos/logo-devers-footer.svg" alt="Dévers — Accueil">
+        </a>
 
         <p class="footer__description">Salle d’escalade associative</p>
 
