@@ -276,3 +276,100 @@ button {
 html:has(.header__nav:popover-open) {
     overflow: hidden;
 }
+/* ChatGPT GPT-6.2 : "j'ai integrer les icones en svg dans VSCode ensuite ?" */
+/* Pied de page — mobile first */
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-20);
+    padding: var(--espace-32) var(--espace-20) var(--espace-24);
+    background-color: var(--texte);
+    color: var(--surface);
+    font-size: var(--taille-texte);
+    line-height: 1.55;
+}
+
+.footer__logo {
+    display: flex;
+    align-items: center;
+    min-height: var(--taille-tactile);
+}
+
+.footer__info {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-4);
+}
+
+.footer__description {
+    font-weight: 700;
+}
+
+.footer__address {
+    font-style: normal;
+}
+
+/* Coordonnées */
+
+.footer__contact {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-12);
+}
+
+.footer__contact a {
+    display: flex;
+    align-items: center;
+    gap: var(--espace-8);
+    min-height: var(--taille-tactile);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.footer__contact img {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
+/* Navigation du footer */
+
+.footer__nav {
+    border-top: var(--bordure-fine) solid var(--superposition);
+    padding-top: var(--espace-20);
+}
+
+.footer__list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-4);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer__list a {
+    display: flex;
+    align-items: center;
+    min-height: var(--taille-tactile);
+    text-decoration: none;
+}
+
+/* Copyright */
+
+.footer__copyright {
+    font-size: var(--taille-petit-texte);
+    line-height: 1.45;
+    color: var(--accent-secondaire);
+}
+
+/* Accessibilité */
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.footer a:focus-visible {
+    outline-color: var(--accent-secondaire);
+}
