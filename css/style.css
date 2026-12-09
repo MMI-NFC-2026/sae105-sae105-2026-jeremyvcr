@@ -1,0 +1,164 @@
+/* Polices d'écriture */
+
+@font-face {
+    font-family: "Barlow";
+    src: url("../medias/fonts/barlow-v13-latin-regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Barlow";
+    src: url("../medias/fonts/barlow-v13-latin-700.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Barlow Condensed";
+    src: url("../medias/fonts/barlow-condensed-v13-latin-600.woff2") format("woff2");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Barlow Condensed";
+    src: url("../medias/fonts/barlow-condensed-v13-latin-800.woff2") format("woff2");
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+/* Variables de la charte graphique */
+
+:root {
+    /* Couleurs */
+    --texte: #0D0D0D;
+    --surface: #FFFFFF;
+    --accent: #D0182A;
+    --accent-secondaire: #FFE600;
+    --surface-secondaire: #F1F1EE;
+    --texte-secondaire: #4A4A4A;
+    --validation: #1D3FD1;
+    --superposition: #F5EDE3;
+
+    /* Typographie */
+    --police-texte: "Barlow", sans-serif;
+    --police-titre: "Barlow Condensed", sans-serif;
+
+    /* Tailles de texte */
+    --taille-hero: 3.5rem;
+    --taille-h1: 2.5rem;
+    --taille-h2: 1.75rem;
+    --taille-h3: 1.25rem;
+    --taille-texte: 1rem;
+    --taille-petit-texte: 0.875rem;
+
+    /* Espacements */
+    --espace-0: 0;
+    --espace-4: 0.25rem;
+    --espace-8: 0.5rem;
+    --espace-12: 0.75rem;
+    --espace-16: 1rem;
+    --espace-20: 1.25rem;
+    --espace-24: 1.5rem;
+    --espace-32: 2rem;
+
+    /* Bordures et accessibilité */
+    --rayon: 0;
+    --bordure-fine: 1px;
+    --bordure-epaisse: 2px;
+    --taille-tactile: 44px;
+}
+/* ChatGPT GPT-6.2 — Prompt : "Ok ensuite ?" 
+   Aide à la mise en place des styles généraux mobile first. */
+
+/* Styles généraux */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--police-texte);
+    font-size: var(--taille-texte);
+    line-height: 1.55;
+    color: var(--texte);
+    background-color: var(--surface);
+}
+
+/* Titres */
+
+h1,
+h2,
+h3 {
+    font-family: var(--police-titre);
+    margin: 0;
+}
+
+h1 {
+    font-size: var(--taille-h1);
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+h2 {
+    font-size: var(--taille-h2);
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+h3 {
+    font-size: var(--taille-h3);
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+p {
+    margin: 0;
+}
+
+/* Médias responsives */
+
+img,
+video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+figure {
+    margin: 0;
+}
+
+/* Liens */
+
+a {
+    color: inherit;
+    text-underline-offset: 0.2em;
+}
+
+/* Formulaires */
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* Accessibilité au clavier */
+
+:focus-visible {
+    outline: 3px solid var(--validation);
+    outline-offset: 3px;
+}
