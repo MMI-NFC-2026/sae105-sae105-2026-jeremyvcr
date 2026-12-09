@@ -8,7 +8,11 @@ La charte « Contrasté énergique » repose sur des titres en Barlow Condensed,
 Après le retour de l’enseignant, les composants réutilisables ont été améliorés et les accroches sur image ont été étendues aux pages des cours et de l’association. Un voile sombre permet d’améliorer la lisibilité des textes sur les photographies.
 
 ## Le HTML
+J’ai commencé l’intégration HTML étape par étape en m’appuyant sur le support de cours d’intégration web et sur l’aide de ChatGPT. J’ai essayé de comprendre le rôle des différentes balises, la méthode BEM et la structure des pages en appliquant les notions vues en cours. J’ai également appris à corriger certaines erreurs, notamment les problèmes d’imbrication des balises et de hiérarchie des titres.
 
+Après avoir intégré les deux premières pages progressivement, j’ai demandé à l’IA de générer le code complet des pages restantes afin de gagner du temps et de respecter les délais de la SAÉ.
+
+J’ai ensuite intégré le code dans VS Code, vérifié chaque page avec le validateur W3C et corrigé les erreurs signalées. J’ai également effectué plusieurs commits pour conserver une trace de mon avancement.
 ## Le CSS
 
 ## Le défi de ma charte
@@ -24,3 +28,8 @@ Le poids total des pages sera vérifié après l’intégration du site.
 ## Le JavaScript
 
 ## L’IA
+J’ai utilisé ChatGPT pour m’accompagner dans les différentes étapes de la SAÉ concernant  l’intégration HTML.
+
+Pour le HTML, j’ai d’abord demandé des explications sur les balises, la méthode BEM et la structure des pages. J’ai réalisé les deux premières pages étape par étape en m’appuyant également sur mon cours. Pour gagner du temps, j’ai ensuite demandé à ChatGPT de générer le code complet des pages restantes.
+
+J’ai vérifié moi-même la validité des sept pages avec le validateur W3C et utilisé l’IA pour comprendre et corriger les erreurs rencontrées.
