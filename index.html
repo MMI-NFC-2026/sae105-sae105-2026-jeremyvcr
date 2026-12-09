@@ -8,7 +8,7 @@
 </head>
 
 <body>
-    <!-- En-tête -->
+
     <header class="header">
         <a class="header__logo" href="index.html">Dévers</a>
 
@@ -22,39 +22,152 @@
         </nav>
     </header>
 
-    <!-- Contenu principal -->
     <main>
 
-        <!-- Accroche principale -->
         <section class="hero">
-            <!-- Contenu à intégrer -->
+            <p class="hero__label">Escalade associative</p>
+
+            <h1 class="hero__title">Des prises, des copains, et le sol jamais très loin.</h1>
+
+            <p class="hero__description">
+                Une salle de bloc de 600 m² gérée par ses grimpeurs : 250 blocs renouvelés chaque mois, des cours pour
+                tous les âges et un tarif qui ne vous fera pas tomber.
+            </p>
+
+            <a class="hero__link" href="cours.html">Voir les cours</a>
         </section>
 
-        <!-- Les cours de la saison -->
         <section class="courses">
-            <!-- Contenu à intégrer -->
+            <h2 class="courses__title">Les cours de la saison</h2>
+
+            <p class="courses__description">
+                De septembre à juin, hors vacances scolaires. La séance d’essai est offerte.
+            </p>
+
+            <div class="courses__list">
+
+                <article class="course-card">
+                    <img class="course-card__image" src="medias/item-1-petits-grimpeurs.webp"
+                        alt="Un enfant sur un mur d’escalade" loading="lazy">
+
+                    <p class="course-card__level">Découverte</p>
+
+                    <h3 class="course-card__title">
+                        <a href="petits-grimpeurs.html">Petits grimpeurs</a>
+                    </h3>
+
+                    <p class="course-card__schedule">Mercredi · 14 h – 15 h 30</p>
+                    <p class="course-card__public">6 à 11 ans</p>
+                </article>
+
+                <!-- ChatGPT (GPT-6.2) : « Tu peux le faire par toi meme sans commit ? » — duplication et adaptation des deux cartes restantes. -->
+
+                <article class="course-card">
+                    <img class="course-card__image" src="medias/item-3-premiers-pas-adultes.webp"
+                        alt="Un adulte qui débute, un moniteur à côté" loading="lazy">
+
+                    <p class="course-card__level">Découverte</p>
+
+                    <h3 class="course-card__title">Premiers pas adultes</h3>
+
+                    <p class="course-card__schedule">Mardi · 19 h – 20 h 30</p>
+                    <p class="course-card__public">Adultes débutants</p>
+                </article>
+
+                <article class="course-card">
+                    <img class="course-card__image" src="medias/item-4-technique-et-lecture-de-bloc.webp"
+                        alt="Une grimpeuse sous un mur en dévers" loading="lazy">
+
+                    <p class="course-card__level">Progression</p>
+
+                    <h3 class="course-card__title">
+                        <a href="technique-lecture-bloc.html">Technique et lecture de bloc</a>
+                    </h3>
+
+                    <p class="course-card__schedule">Jeudi · 19 h – 21 h</p>
+                    <p class="course-card__public">Adultes</p>
+                </article>
+
+            </div>
+
+            <a class="courses__link" href="cours.html">Les 6 cours</a>
         </section>
 
-        <!-- Votre première séance -->
         <section class="first-session">
-            <!-- Contenu à intégrer -->
+            <h2 class="first-session__title">Votre première séance</h2>
+
+            <ol class="first-session__list">
+                <li class="first-session__item">
+                    <h3>Vous réservez une séance d’essai</h3>
+                    <p>Gratuite, avec un moniteur, pour découvrir la salle et ses règles.</p>
+                </li>
+
+                <li class="first-session__item">
+                    <h3>Vous apprenez à tomber</h3>
+                    <p>C’est le premier geste : se réceptionner sur le tapis sans se faire mal.</p>
+                </li>
+
+                <li class="first-session__item">
+                    <h3>Vous grimpez</h3>
+                    <p>Les premiers blocs se montent presque comme une échelle. Les autres, ça viendra.</p>
+                </li>
+            </ol>
         </section>
 
-        <!-- Témoignage -->
-        <section class="testimonial">
-            <!-- Contenu à intégrer -->
-        </section>
+        <div class="testimonial">
+            <blockquote class="testimonial__quote">
+                <p>« J’avais le vertige en haut d’un escabeau. Aujourd’hui, je passe mes jeudis soir la tête en bas sous
+                    le dévers. »</p>
+            </blockquote>
 
-        <!-- Adhésion -->
+            <p class="testimonial__author">Karine, adhérente depuis 2025</p>
+
+        </div>
+
         <section class="membership">
-            <!-- Contenu à intégrer -->
+            <h2 class="membership__title">Adhérer : 180 € l’année</h2>
+
+            <p class="membership__description">
+                L’adhésion donne un accès libre à la salle tous les jours, la location de chaussons à moitié prix et des
+                réductions sur les cours. Tarif réduit à 120 € pour les moins de 18 ans et les étudiants.
+            </p>
+
+            <a class="membership__link" href="contact.html">
+                Réserver une séance d’essai
+            </a>
+
         </section>
 
     </main>
 
-    <!-- Pied de page -->
     <footer class="footer">
-        <!-- Contenu à intégrer -->
+        <a class="footer__logo" href="index.html">Dévers</a>
+
+        <p class="footer__description">Salle d’escalade associative</p>
+
+        <address class="footer__address">
+            18 rue de la Halle, 25200 Grand-Charmont
+        </address>
+
+        <p class="footer__hours">
+            du lundi au vendredi, 17 h – 22 h · samedi et dimanche, 10 h – 19 h
+        </p>
+        <div class="footer__contact">
+            <a href="mailto:salut@devers-escalade.fr">salut@devers-escalade.fr</a>
+            <a href="tel:+33353010077">03 53 01 00 77</a>
+        </div>
+
+        <nav class="footer__nav" aria-label="Navigation de pied de page">
+            <ul class="footer__list">
+                <li><a href="cours.html">Les cours</a></li>
+                <li><a href="l-association.html">L’association</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="mentions-legales.html">Mentions légales</a></li>
+            </ul>
+        </nav>
+
+        <p class="footer__copyright">© 2027 Dévers — association loi 1901</p>
+
     </footer>
 
 </body>
