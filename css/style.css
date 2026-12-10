@@ -498,6 +498,24 @@ html:has(.header__nav:popover-open) {
     width: 100%;
 }
 
+.hero + .courses .courses__list {
+    flex-direction: row;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+}
+
+.hero + .courses .courses__list > .course-card {
+    flex: 0 0 100%;
+    scroll-snap-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero + .courses .courses__list {
+        scroll-behavior: auto;
+    }
+}
+
 /* Carte de cours */
 
 .course-card {
@@ -593,4 +611,22 @@ html:has(.header__nav:popover-open) {
 
 .courses__link:hover {
     text-decoration: underline;
+}
+/* Commandes du carrousel */
+
+.courses__controls:not([hidden]) {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--espace-8);
+    width: 100%;
+}
+
+.courses__controls button {
+    min-height: 48px;
+    padding: var(--espace-12) var(--espace-20);
+    border: var(--bordure-epaisse) solid var(--texte);
+    background-color: transparent;
+    color: var(--texte);
+    font-weight: 700;
+    line-height: 1.2;
 }
