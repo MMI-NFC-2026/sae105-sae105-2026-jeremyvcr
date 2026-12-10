@@ -43,7 +43,7 @@ Ce fichier donne aussi ce que les wireframes ne montrent pas en entier : toutes 
 
 **La liste**
 - Titre : Les cours de la saison
-- Intro : De septembre à juin, hors vacances scolaires. La séance d’essai est offerte.
+- Intro : De septembre à juin, hors vacances scolaires. La séance d’essai est de 10 euros.
 - Trois cartes :
   - **Petits grimpeurs**
     - Étiquette : Découverte
@@ -63,7 +63,7 @@ Ce fichier donne aussi ce que les wireframes ne montrent pas en entier : toutes 
 - Bouton : Les 6 cours
 
 **Votre première séance**
-1. **Vous réservez une séance d’essai** — Gratuite, avec un moniteur, pour découvrir la salle et ses règles.
+1. **Vous réservez une séance d’essai** — 10 euros, avec un moniteur, pour découvrir la salle et ses règles.
 2. **Vous apprenez à tomber** — C’est le premier geste : se réceptionner sur le tapis sans se faire mal.
 3. **Vous grimpez** — Les premiers blocs se montent presque comme une échelle. Les autres, ça viendra.
 
