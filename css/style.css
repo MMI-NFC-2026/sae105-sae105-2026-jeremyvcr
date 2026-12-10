@@ -295,6 +295,10 @@ html:has(.header__nav:popover-open) {
     align-items: center;
     min-height: var(--taille-tactile);
 }
+.footer__logo img {
+    width: 100px;
+    height: auto;
+}
 
 .footer__info {
     display: flex;
@@ -629,4 +633,352 @@ html:has(.header__nav:popover-open) {
     color: var(--texte);
     font-weight: 700;
     line-height: 1.2;
+}
+/* ChatGPT GPT-6.2 — Prompt : "cest bon alors tout est ok"
+   Aide à la mise en forme selon les propriétés Figma. */
+
+/* Votre première séance */
+
+.first-session {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-20);
+    padding: var(--espace-32) var(--espace-20);
+    background-color: var(--surface);
+}
+
+.first-session__title {
+    font-size: var(--taille-h1);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+}
+
+.first-session__list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-20);
+    margin: 0;
+    padding-left: 48px;
+}
+
+.first-session__item {
+    padding-left: 0;
+}
+
+.first-session__item::marker {
+    font-family: var(--police-titre);
+    font-size: var(--taille-h1);
+    font-weight: 800;
+    color: var(--accent);
+}
+
+.first-session__item h3 {
+    font-size: var(--taille-h3);
+    font-weight: 600;
+    line-height: 1.25;
+    margin-bottom: var(--espace-4);
+}
+
+.first-session__item p {
+    color: var(--texte-secondaire);
+    line-height: 1.55;
+}
+
+/* Témoignage */
+
+.testimonial {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-16);
+    padding: var(--espace-32) var(--espace-20);
+    background-color: var(--texte);
+    color: var(--surface);
+}
+
+.testimonial__quote {
+    margin: 0;
+    font-family: var(--police-titre);
+    font-size: var(--taille-h2);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+}
+
+.testimonial__author {
+    color: var(--accent-secondaire);
+    font-weight: 700;
+    line-height: 1.55;
+}
+
+/* Adhésion */
+
+.membership {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--espace-16);
+    padding: var(--espace-32) var(--espace-20);
+    background-color: var(--surface);
+}
+
+.membership__title {
+    font-size: 2.375rem;
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+}
+
+.membership__description {
+    font-size: var(--taille-texte);
+    line-height: 1.55;
+}
+
+.membership__link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--espace-8);
+    min-height: 48px;
+    padding: var(--espace-12) var(--espace-20);
+    background-color: var(--accent);
+    color: var(--surface);
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+}
+
+.membership__link img {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+.membership__link:hover {
+    text-decoration: underline;
+}
+/* ChatGPT GPT-6.2 — Prompt : "voici le rendu de lapercu"
+   Aide à la mise en forme du formulaire selon Figma. */
+
+/* Page Contact — mobile first */
+
+.contact-page {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-24);
+    padding: var(--espace-16)
+        var(--espace-20)
+        var(--espace-32);
+}
+
+/* Fil d'Ariane */
+
+.breadcrumb {
+    color: var(--texte-secondaire);
+    font-size: var(--taille-petit-texte);
+    line-height: 1.45;
+}
+
+.breadcrumb__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--espace-8);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.breadcrumb__list li + li::before {
+    content: "/";
+    margin-right: var(--espace-8);
+}
+
+/* Titre et introduction */
+
+.contact-page .page-title {
+    font-family: var(--police-titre);
+    font-size: var(--taille-hero);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+}
+
+.contact-page .page-intro {
+    font-size: 1.25rem;
+    line-height: 1.45;
+}
+
+/* Formulaire */
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-20);
+}
+
+.contact-form__field {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-4);
+}
+
+.contact-form__field label {
+    font-weight: 700;
+    line-height: 1.55;
+}
+
+.contact-form__field input,
+.contact-form__field select,
+.contact-form__field textarea {
+    width: 100%;
+    min-height: 48px;
+    padding: var(--espace-12);
+    border: 2px solid var(--texte-secondaire);
+    border-radius: 0;
+    background-color: var(--surface);
+    color: var(--texte);
+    font: inherit;
+    box-sizing: border-box;
+}
+
+.contact-form__field textarea {
+    height: 132px;
+    min-height: 132px;
+    resize: vertical;
+}
+
+.contact-form__help {
+    color: var(--texte-secondaire);
+    font-size: var(--taille-petit-texte);
+    line-height: 1.45;
+}
+
+/* Consentement */
+
+.contact-form__consent {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--espace-12);
+    min-height: 44px;
+}
+
+.contact-form__consent input {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    accent-color: var(--accent);
+}
+
+/* Bouton d'envoi */
+
+.contact-form__button {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    gap: var(--espace-8);
+    min-height: 48px;
+    padding: var(--espace-12) var(--espace-20);
+    border: none;
+    background-color: var(--accent);
+    color: var(--surface);
+    font: inherit;
+    font-weight: 700;
+    line-height: 1.2;
+    cursor: pointer;
+}
+
+.contact-form__button img {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+/* Informations demandées par le client #2 */
+
+.contact-form__information {
+    font-size: var(--taille-texte);
+    line-height: 1.55;
+}
+
+/* Accessibilité du formulaire */
+
+.contact-form input:focus-visible,
+.contact-form select:focus-visible,
+.contact-form textarea:focus-visible,
+.contact-form button:focus-visible {
+    outline: 2px solid var(--texte);
+    outline-offset: 3px;
+}
+/* ChatGPT GPT-6.2 : "jai importer les icones"
+   Aide à la mise en forme selon Figma. */
+
+/* Nous trouver */
+
+.location {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-8);
+}
+
+.location__title {
+    font-family: var(--police-titre);
+    font-size: var(--taille-h1);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+    margin-bottom: var(--espace-16);
+}
+
+.location__address,
+.location__hours,
+.location__contact a {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--espace-8);
+    font-size: var(--taille-texte);
+    line-height: 1.55;
+    font-style: normal;
+}
+
+.location__address img,
+.location__hours img,
+.location__contact img {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    margin-top: 4px;
+}
+
+.location__contact {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-8);
+}
+
+.location__contact a {
+    color: var(--texte);
+    text-decoration: none;
+}
+
+.location__contact a:hover {
+    text-decoration: underline;
+}
+
+/* Plan d'accès */
+
+.location__map {
+    margin: 0;
+    margin-top: var(--espace-16);
+}
+
+.location__map-image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.location__map-caption {
+    margin-top: var(--espace-8);
+    color: var(--texte-secondaire);
+    font-size: var(--taille-petit-texte);
+    line-height: 1.45;
 }
