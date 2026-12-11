@@ -12,7 +12,7 @@
 
 - **Nom** : Jeremy VICAIRE
 - **Groupe** : Gr A2
-- **URL du site** :
+- **URL du site** : https://sae106-devers.jeremy-vicaire.fr
 - **URL Figma** : https://www.figma.com/design/m1s0b0WURWrfM832gp3oTC
 
 Les quatre champs sont obligatoires. Complète l’adresse de ton site dès ta première mise en ligne.
