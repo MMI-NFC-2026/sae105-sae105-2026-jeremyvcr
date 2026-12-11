@@ -1191,3 +1191,153 @@ html:has(.header__nav:popover-open) {
     font-size: var(--taille-petit-texte);
     line-height: 1.45;
 }
+/* Informations pratiques */
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.course-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--espace-24);
+}
+
+.course-info__list {
+    width: 100%;
+    margin: 0;
+    padding: var(--espace-20);
+    background-color: var(--surface-secondaire);
+}
+
+.course-info__list dt {
+    color: var(--texte-secondaire);
+    font-size: var(--taille-petit-texte);
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.course-info__list dd {
+    margin: var(--espace-4) 0 var(--espace-12);
+    font-weight: 700;
+}
+
+.course-info__list dd:last-child {
+    margin-bottom: 0;
+}
+/* Bouton de réservation */
+
+.course-info__link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--espace-8);
+    min-height: 48px;
+    padding: var(--espace-12) var(--espace-20);
+    background-color: var(--accent);
+    color: var(--surface);
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+}
+
+.course-info__link img {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+.course-info__link:hover {
+    text-decoration: underline;
+}
+/* Ce qu'ils vont apprendre */
+
+.learning {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-16);
+}
+
+.learning__title {
+    font-size: var(--taille-h1);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+}
+
+.learning__list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-16);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.learning__list li {
+    padding-left: 36px;
+    background-image: url("../medias/icones/validation.svg");
+    background-repeat: no-repeat;
+    background-position: top left;
+    background-size: 24px 24px;
+}
+/* À apporter */
+
+.equipment {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-8);
+}
+
+.equipment__title {
+    letter-spacing: -0.01em;
+}
+
+.equipment__description {
+    line-height: 1.55;
+}
+/* Galerie photographique */
+
+.gallery {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-16);
+}
+
+.gallery__title {
+    font-size: var(--taille-h1);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+}
+
+.gallery__list {
+    display: flex;
+    gap: var(--espace-8);
+}
+
+.gallery__image {
+    width: calc((100% - var(--espace-8)) / 2);
+    height: 152px;
+    object-fit: cover;
+}
+/* Cours associé */
+
+.related-course {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-16);
+}
+
+.related-course__title {
+    font-size: var(--taille-h1);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+}

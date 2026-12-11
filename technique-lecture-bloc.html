@@ -39,7 +39,7 @@
 
     </header>
 
-    <main>
+    <main class="course-detail-page">
         <nav class="breadcrumb" aria-label="Fil d’Ariane">
             <ol class="breadcrumb__list">
                 <li><a href="index.html">Accueil</a></li>
@@ -49,27 +49,36 @@
         </nav>
 
         <section class="course-detail">
-            <p class="course-detail__level">Progression</p>
-
-            <h1 class="course-detail__title">Technique et lecture de bloc</h1>
-
-            <p class="course-detail__description">
-                Vous grimpez depuis quelques mois et vous plafonnez ? Ce cours travaille ce qui fait la différence : les
-                pieds, l’équilibre, et la lecture du passage avant d’y aller.
-            </p>
 
             <figure class="course-detail__figure">
-                <img class="course-detail__image" src="medias/item-4-technique-et-lecture-de-bloc.webp"
-                    alt="Une grimpeuse sous un mur en dévers">
+
+                <div class="course-detail__hero">
+
+                    <img class="course-detail__image" src="medias/item-4-technique-et-lecture-de-bloc.webp"
+                        alt="Une personne grimpant sous un volume jaune">
+
+                    <p class="course-detail__level">Progression</p>
+
+                    <h1 class="course-detail__title">Technique et lecture de bloc</h1>
+
+                    <p class="course-detail__description">
+                        Vous grimpez depuis quelques mois et vous plafonnez ?
+                        Ce cours travaille ce qui fait la différence : les pieds,
+                        l’équilibre, et la lecture du passage avant d’y aller.
+                    </p>
+
+                </div>
 
                 <figcaption>
                     Lecture d’un bloc avant l’essai, sous le grand dévers.
                 </figcaption>
+
             </figure>
+
         </section>
 
         <section class="course-info">
-            <h2 class="course-info__title">Infos pratiques</h2>
+            <h2 class="course-info__title visually-hidden">Infos pratiques</h2>
 
             <dl class="course-info__list">
                 <dt>Public</dt>
@@ -90,6 +99,7 @@
 
             <a class="course-info__link" href="contact.html">
                 S’inscrire au prochain cycle
+                <img src="medias/icones/fleche-blanche.svg" alt="" width="24" height="24">
             </a>
         </section>
 
@@ -117,30 +127,47 @@
             <h2 class="gallery__title">En images</h2>
 
             <div class="gallery__list">
+
                 <img class="gallery__image" src="medias/fiche-2-galerie-1.webp"
-                    alt="Des mains couvertes de magnésie sur une prise" loading="lazy">
+                    alt="Des grimpeurs dans une salle d’escalade" loading="lazy">
 
                 <img class="gallery__image" src="medias/fiche-2-galerie-2.webp"
-                    alt="Un grimpeur qui observe le mur, bras croisés" loading="lazy">
+                    alt="Un grimpeur sur un mur rouge aux prises colorées" loading="lazy">
+
             </div>
         </section>
 
         <section class="related-course">
+
             <h2 class="related-course__title">Un autre cours ?</h2>
 
             <article class="course-card">
+
                 <img class="course-card__image" src="medias/item-1-petits-grimpeurs.webp"
                     alt="Un enfant sur un mur d’escalade" loading="lazy">
 
-                <p class="course-card__level">Découverte</p>
+                <div class="course-card__content">
 
-                <h3 class="course-card__title">
-                    <a href="petits-grimpeurs.html">Petits grimpeurs</a>
-                </h3>
+                    <p class="course-card__level">Découverte</p>
 
-                <p class="course-card__schedule">Mercredi · 14 h – 15 h 30</p>
-                <p class="course-card__public">6 à 11 ans</p>
+                    <h3 class="course-card__title">
+                        <a href="petits-grimpeurs.html">Petits grimpeurs</a>
+                    </h3>
+
+                    <p class="course-card__schedule">
+                        <img src="medias/icones/horloge.svg" alt="" width="16" height="16">
+                        Mercredi · 14 h – 15 h 30
+                    </p>
+
+                    <p class="course-card__public">
+                        <img src="medias/icones/groupe.svg" alt="" width="16" height="16">
+                        6 à 11 ans
+                    </p>
+
+                </div>
+
             </article>
+
         </section>
 
     </main>
