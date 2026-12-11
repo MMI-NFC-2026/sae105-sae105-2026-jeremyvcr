@@ -7,6 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dévers — Les cours</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="src/js/filtres.js" defer></script>
 </head>
 
 <body>
@@ -39,7 +40,7 @@
 
     </header>
 
-    <main>
+    <main class="courses-page">
         <nav class="breadcrumb" aria-label="Fil d’Ariane">
             <ol class="breadcrumb__list">
                 <li><a href="index.html">Accueil</a></li>
@@ -47,111 +48,220 @@
             </ol>
         </nav>
 
-        <h1 class="page-title">Les cours</h1>
+        <section class="courses-hero">
 
-        <p class="page-intro">
-            Tous les cours sont encadrés par un moniteur diplômé d’État. Le prix comprend le matériel : seuls les
-            chaussons sont à prévoir, et ils se louent sur place.
-        </p>
+            <h1 class="page-title">Les cours</h1>
+
+            <p class="page-intro">
+                Tous les cours sont encadrés par un moniteur diplômé d’État.
+                Le prix comprend le matériel : seuls les chaussons sont à
+                prévoir, et ils se louent sur place.
+            </p>
+
+        </section>
+        <!-- ChatGPT GPT-6.2 : "Ok daccord alors allons-y"
+     Aide à la mise en forme des filtres selon Figma. -->
+
         <form class="filters">
+
             <fieldset class="filters__group">
+
                 <legend>Filtrer les cours</legend>
 
-                <label for="public">Public</label>
-                <select name="public" id="public">
-                    <option value="tous">Tous</option>
-                    <option value="enfants">Enfants</option>
-                    <option value="ados">Ados</option>
-                    <option value="adultes">Adultes</option>
-                    <option value="familles">Familles</option>
-                </select>
+                <div class="filters__field">
+                    <label for="public">Public</label>
 
-                <label for="niveau">Niveau</label>
-                <select name="niveau" id="niveau">
-                    <option value="tous">Tous</option>
-                    <option value="decouverte">Découverte</option>
-                    <option value="progression">Progression</option>
-                    <option value="perfectionnement">Perfectionnement</option>
-                </select>
+                    <select name="public" id="public">
+                        <option value="tous">Tous les publics</option>
+                        <option value="enfants">Enfants</option>
+                        <option value="ados">Ados</option>
+                        <option value="adultes">Adultes</option>
+                        <option value="familles">Familles</option>
+                    </select>
+                </div>
 
-                <button class="filters__button" type="submit">Filtrer</button>
+                <div class="filters__field">
+                    <label for="niveau">Niveau</label>
+
+                    <select name="niveau" id="niveau">
+                        <option value="tous">Tous les niveaux</option>
+                        <option value="decouverte">Découverte</option>
+                        <option value="progression">Progression</option>
+                        <option value="perfectionnement">Perfectionnement</option>
+                    </select>
+                </div>
+
+                <button class="filters__button" type="submit">
+                    Filtrer
+                    <img src="medias/icones/fleche-blanche.svg" alt="" width="24" height="24">
+                </button>
+
             </fieldset>
+
         </form>
 
-        <p class="courses__count">6 cours cette saison</p>
+        <p class="courses__count" role="status">6 cours cette saison</p>
+
         <div class="courses__list">
-            <article class="course-card">
+
+            <article class="course-card" data-public="enfants" data-niveau="decouverte">
+
                 <img class="course-card__image" src="medias/item-1-petits-grimpeurs.webp"
                     alt="Un enfant sur un mur d’escalade" loading="lazy">
 
-                <p class="course-card__level">Découverte</p>
+                <div class="course-card__content">
 
-                <h2 class="course-card__title">
-                    <a href="petits-grimpeurs.html">Petits grimpeurs</a>
-                </h2>
+                    <p class="course-card__level">Découverte</p>
 
-                <p class="course-card__schedule">Mercredi · 14 h – 15 h 30</p>
-                <p class="course-card__public">6 à 11 ans</p>
+                    <h2 class="course-card__title">
+                        <a href="petits-grimpeurs.html">Petits grimpeurs</a>
+                    </h2>
+
+                    <p class="course-card__schedule">
+                        <img src="medias/icones/horloge.svg" alt="" width="16" height="16">
+                        Mercredi · 14 h – 15 h 30
+                    </p>
+
+                    <p class="course-card__public">
+                        <img src="medias/icones/groupe.svg" alt="" width="16" height="16">
+                        6 à 11 ans
+                    </p>
+
+                </div>
+
             </article>
-            <article class="course-card">
+
+            <article class="course-card" data-public="ados" data-niveau="progression">
+
                 <img class="course-card__image" src="medias/item-2-ados-en-bloc.webp"
                     alt="Un adolescent en plein mouvement sur un bloc" loading="lazy">
 
-                <p class="course-card__level">Progression</p>
+                <div class="course-card__content">
 
-                <h2 class="course-card__title">Ados en bloc</h2>
+                    <p class="course-card__level">Progression</p>
 
-                <p class="course-card__schedule">Mercredi · 16 h – 18 h</p>
-                <p class="course-card__public">12 à 17 ans</p>
+                    <h2 class="course-card__title">Ados en bloc</h2>
+
+                    <p class="course-card__schedule">
+                        <img src="medias/icones/horloge.svg" alt="" width="16" height="16">
+                        Mercredi · 16 h – 18 h
+                    </p>
+
+                    <p class="course-card__public">
+                        <img src="medias/icones/groupe.svg" alt="" width="16" height="16">
+                        12 à 17 ans
+                    </p>
+
+                </div>
+
             </article>
 
-            <article class="course-card">
+            <article class="course-card" data-public="adultes" data-niveau="decouverte">
+
                 <img class="course-card__image" src="medias/item-3-premiers-pas-adultes.webp"
                     alt="Un adulte qui débute, un moniteur à côté" loading="lazy">
 
-                <p class="course-card__level">Découverte</p>
+                <div class="course-card__content">
 
-                <h2 class="course-card__title">Premiers pas adultes</h2>
+                    <p class="course-card__level">Découverte</p>
 
-                <p class="course-card__schedule">Mardi · 19 h – 20 h 30</p>
-                <p class="course-card__public">Adultes débutants</p>
+                    <h2 class="course-card__title">Premiers pas adultes</h2>
+
+                    <p class="course-card__schedule">
+                        <img src="medias/icones/horloge.svg" alt="" width="16" height="16">
+                        Mardi · 19 h – 20 h 30
+                    </p>
+
+                    <p class="course-card__public">
+                        <img src="medias/icones/groupe.svg" alt="" width="16" height="16">
+                        Adultes débutants
+                    </p>
+
+                </div>
+
             </article>
 
-            <article class="course-card">
+            <article class="course-card" data-public="adultes" data-niveau="progression">
+
                 <img class="course-card__image" src="medias/item-4-technique-et-lecture-de-bloc.webp"
                     alt="Une grimpeuse sous un mur en dévers" loading="lazy">
 
-                <p class="course-card__level">Progression</p>
+                <div class="course-card__content">
 
-                <h2 class="course-card__title">
-                    <a href="technique-lecture-bloc.html">Technique et lecture de bloc</a>
-                </h2>
+                    <p class="course-card__level">Progression</p>
 
-                <p class="course-card__schedule">Jeudi · 19 h – 21 h</p>
-                <p class="course-card__public">Adultes</p>
+                    <h2 class="course-card__title">
+                        <a href="technique-lecture-bloc.html">
+                            Technique et lecture de bloc
+                        </a>
+                    </h2>
+
+                    <p class="course-card__schedule">
+                        <img src="medias/icones/horloge.svg" alt="" width="16" height="16">
+                        Jeudi · 19 h – 21 h
+                    </p>
+
+                    <p class="course-card__public">
+                        <img src="medias/icones/groupe.svg" alt="" width="16" height="16">
+                        Adultes
+                    </p>
+
+                </div>
+
             </article>
-            <article class="course-card">
+
+            <article class="course-card" data-public="ados adultes" data-niveau="perfectionnement">
+
                 <img class="course-card__image" src="medias/item-5-entrainement-competition.webp"
                     alt="Un grimpeur suspendu par les doigts" loading="lazy">
 
-                <p class="course-card__level">Perfectionnement</p>
+                <div class="course-card__content">
 
-                <h2 class="course-card__title">Entraînement compétition</h2>
+                    <p class="course-card__level">Perfectionnement</p>
 
-                <p class="course-card__schedule">Lundi · 18 h – 20 h</p>
-                <p class="course-card__public">Dès 14 ans, sur sélection</p>
+                    <h2 class="course-card__title">
+                        Entraînement compétition
+                    </h2>
+
+                    <p class="course-card__schedule">
+                        <img src="medias/icones/horloge.svg" alt="" width="16" height="16">
+                        Lundi · 18 h – 20 h
+                    </p>
+
+                    <p class="course-card__public">
+                        <img src="medias/icones/groupe.svg" alt="" width="16" height="16">
+                        Dès 14 ans, sur sélection
+                    </p>
+
+                </div>
+
             </article>
-            <article class="course-card">
+
+            <article class="course-card" data-public="familles" data-niveau="decouverte">
+
                 <img class="course-card__image" src="medias/item-6-grimpe-en-famille.webp"
                     alt="Un parent et un enfant au pied d’un mur" loading="lazy">
 
-                <p class="course-card__level">Découverte</p>
+                <div class="course-card__content">
 
-                <h2 class="course-card__title">Grimpe en famille</h2>
+                    <p class="course-card__level">Découverte</p>
 
-                <p class="course-card__schedule">Samedi · 10 h – 11 h 30</p>
-                <p class="course-card__public">Un adulte et un enfant dès 4 ans</p>
+                    <h2 class="course-card__title">Grimpe en famille</h2>
+
+                    <p class="course-card__schedule">
+                        <img src="medias/icones/horloge.svg" alt="" width="16" height="16">
+                        Samedi · 10 h – 11 h 30
+                    </p>
+
+                    <p class="course-card__public">
+                        <img src="medias/icones/groupe.svg" alt="" width="16" height="16">
+                        Un adulte et un enfant dès 4 ans
+                    </p>
+
+                </div>
+
             </article>
+
         </div>
     </main>
 
