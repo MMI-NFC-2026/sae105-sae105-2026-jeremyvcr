@@ -1638,3 +1638,43 @@ html:has(.header__nav:popover-open) {
 html:has(.lightbox[open]) {
     overflow: hidden;
 }
+/* Page Mentions légales */
+
+.legal-page {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-24);
+    padding: var(--espace-16) var(--espace-20) var(--espace-32);
+}
+.legal-page .page-title {
+    font-size: var(--taille-hero);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+}
+
+.legal {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-12);
+}
+
+.legal__title {
+    font-size: var(--taille-h1);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+}
+
+.legal__description {
+    font-size: var(--taille-texte);
+    line-height: 1.55;
+}
+
+.legal__credits {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-8);
+    margin: 0;
+    padding-left: var(--espace-20);
+}
