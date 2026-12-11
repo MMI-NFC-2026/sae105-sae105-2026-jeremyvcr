@@ -7,6 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dévers — Technique et lecture de bloc</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="src/js/lightbox.js" defer></script>
 </head>
 
 <body>
@@ -171,6 +172,38 @@
         </section>
 
     </main>
+    <dialog class="lightbox" aria-label="Galerie photographique">
+
+        <button class="lightbox__close" type="button">
+            Fermer ×
+        </button>
+
+        <div class="lightbox__content">
+
+            <img class="lightbox__image" src="medias/item-4-technique-et-lecture-de-bloc.webp"
+                alt="Une personne grimpant sous un volume jaune">
+
+            <p class="lightbox__caption"></p>
+
+            <p class="lightbox__count" role="status">1 / 3</p>
+
+            <div class="lightbox__controls">
+
+                <button class="lightbox__prev" type="button">
+                    <img src="medias/icones/fleche-blanche.svg" alt="" width="24" height="24">
+                    Précédente
+                </button>
+
+                <button class="lightbox__next" type="button">
+                    Suivante
+                    <img src="medias/icones/fleche-blanche.svg" alt="" width="24" height="24">
+                </button>
+
+            </div>
+
+        </div>
+
+    </dialog>
 
     <footer class="footer">
 
