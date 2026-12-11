@@ -1341,3 +1341,165 @@ html:has(.header__nav:popover-open) {
     line-height: 1.1;
     letter-spacing: -0.015em;
 }
+/* ChatGPT GPT-6.2 — Aide à l'intégration
+   de la page association selon Figma. */
+
+/* Page Association */
+
+.association-page {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-24);
+    padding: var(--espace-16) var(--espace-20) var(--espace-32);
+}
+
+.association-hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: var(--espace-12);
+    min-height: 320px;
+    padding: var(--espace-24) var(--espace-20);
+    color: var(--surface);
+    background-color: var(--texte);
+    background-image:
+        linear-gradient(to bottom,
+            rgba(13, 13, 13, 0.60) 0%,
+            rgba(13, 13, 13, 0.72) 45%,
+            rgba(13, 13, 13, 0.92) 100%),
+        url("../medias/accroche.webp");
+    background-size: cover;
+    background-position: center;
+}
+
+.association-hero__title {
+    font-size: var(--taille-hero);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+}
+
+.association-hero__description {
+    font-size: 1.25rem;
+    line-height: 1.45;
+}
+/* Vidéo de présentation */
+
+.association-video__player {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-color: var(--texte);
+}
+
+.association-video__caption {
+    margin-top: var(--espace-8);
+    color: var(--texte-secondaire);
+    font-size: var(--taille-petit-texte);
+    line-height: 1.45;
+}
+/* Notre histoire */
+
+.history {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-24);
+}
+
+.history__title {
+    font-size: var(--taille-h1);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+}
+
+.history__description {
+    font-size: var(--taille-texte);
+    line-height: 1.55;
+}
+/* Témoignage de la page Association */
+
+.association-page .testimonial {
+    padding: var(--espace-20);
+}
+/* Équipe de l'association */
+
+.team {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-24);
+}
+
+.team__title {
+    font-size: var(--taille-h1);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+}
+
+.team__list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-24);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.team__member {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-4);
+}
+
+.team__name {
+    font-family: var(--police-texte);
+    font-size: var(--taille-texte);
+    font-weight: 700;
+    line-height: 1.55;
+}
+
+.team__role {
+    color: var(--texte-secondaire);
+    font-size: var(--taille-petit-texte);
+    line-height: 1.45;
+}
+/* Partenaires de l'association */
+
+.partners {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-24);
+}
+
+.partners__title {
+    font-size: var(--taille-h1);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+}
+
+.partners__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--espace-24) var(--espace-12);
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.partners__item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: calc((100% - var(--espace-12)) / 2);
+    min-height: 72px;
+    padding: var(--espace-8);
+    background-color: var(--surface-secondaire);
+    border: var(--bordure-fine) solid var(--texte);
+}
+
+.partners__logo {
+    width: 100%;
+    height: 54px;
+    object-fit: contain;
+}
