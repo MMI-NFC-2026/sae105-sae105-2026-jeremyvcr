@@ -1791,3 +1791,25 @@ html:has(.lightbox[open]) {
     background-color: transparent;
     font-size: var(--taille-petit-texte);
 }
+/* Résultats de la recherche */
+
+.search-form__status {
+    font-weight: 700;
+}
+
+.search-form__results {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-8);
+    margin: 0;
+    padding-left: var(--espace-20);
+}
+
+.search-form__results a {
+    font-weight: 700;
+}
+
+.search-form__status:empty,
+.search-form__results:empty {
+    display: none;
+}
