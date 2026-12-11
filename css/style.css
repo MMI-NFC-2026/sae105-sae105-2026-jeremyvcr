@@ -1083,7 +1083,8 @@ html:has(.header__nav:popover-open) {
     color: var(--texte-secondaire);
 }
 
-.filters__button {
+.filters__button,
+.search-form__button {
     display: inline-flex;
     align-items: center;
     align-self: flex-start;
@@ -1099,7 +1100,8 @@ html:has(.header__nav:popover-open) {
     cursor: pointer;
 }
 
-.filters__button img {
+.filters__button img,
+.search-form__button img {
     width: 24px;
     height: 24px;
     flex-shrink: 0;
@@ -1115,13 +1117,16 @@ html:has(.header__nav:popover-open) {
     font-weight: 700;
     line-height: 1.55;
 }
+
 .courses-page .courses__list {
     flex-direction: column;
     gap: var(--espace-24);
 }
+
 .courses-page .course-card[hidden] {
     display: none;
 }
+
 .course-detail-page {
     display: flex;
     flex-direction: column;
@@ -1156,12 +1161,11 @@ html:has(.header__nav:popover-open) {
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(
-        rgba(0, 0, 0, 0.6),
-        rgba(0, 0, 0, 0.92)
-    );
+    background: linear-gradient(rgba(0, 0, 0, 0.6),
+            rgba(0, 0, 0, 0.92));
     z-index: -1;
 }
+
 .course-detail__level {
     padding: var(--espace-4) var(--espace-12);
     background-color: var(--accent-secondaire);
@@ -1191,6 +1195,7 @@ html:has(.header__nav:popover-open) {
     font-size: var(--taille-petit-texte);
     line-height: 1.45;
 }
+
 /* Informations pratiques */
 
 .visually-hidden {
@@ -1232,6 +1237,7 @@ html:has(.header__nav:popover-open) {
 .course-info__list dd:last-child {
     margin-bottom: 0;
 }
+
 /* Bouton de réservation */
 
 .course-info__link {
@@ -1256,6 +1262,7 @@ html:has(.header__nav:popover-open) {
 .course-info__link:hover {
     text-decoration: underline;
 }
+
 /* Ce qu'ils vont apprendre */
 
 .learning {
@@ -1287,6 +1294,7 @@ html:has(.header__nav:popover-open) {
     background-position: top left;
     background-size: 24px 24px;
 }
+
 /* À apporter */
 
 .equipment {
@@ -1302,6 +1310,7 @@ html:has(.header__nav:popover-open) {
 .equipment__description {
     line-height: 1.55;
 }
+
 /* Galerie photographique */
 
 .gallery {
@@ -1327,6 +1336,7 @@ html:has(.header__nav:popover-open) {
     height: 152px;
     object-fit: cover;
 }
+
 /* Cours associé */
 
 .related-course {
@@ -1341,6 +1351,7 @@ html:has(.header__nav:popover-open) {
     line-height: 1.1;
     letter-spacing: -0.015em;
 }
+
 /* ChatGPT GPT-6.2 — Aide à l'intégration
    de la page association selon Figma. */
 
@@ -1383,6 +1394,7 @@ html:has(.header__nav:popover-open) {
     font-size: 1.25rem;
     line-height: 1.45;
 }
+
 /* Vidéo de présentation */
 
 .association-video__player {
@@ -1397,6 +1409,7 @@ html:has(.header__nav:popover-open) {
     font-size: var(--taille-petit-texte);
     line-height: 1.45;
 }
+
 /* Notre histoire */
 
 .history {
@@ -1416,11 +1429,13 @@ html:has(.header__nav:popover-open) {
     font-size: var(--taille-texte);
     line-height: 1.55;
 }
+
 /* Témoignage de la page Association */
 
 .association-page .testimonial {
     padding: var(--espace-20);
 }
+
 /* Équipe de l'association */
 
 .team {
@@ -1463,6 +1478,7 @@ html:has(.header__nav:popover-open) {
     font-size: var(--taille-petit-texte);
     line-height: 1.45;
 }
+
 /* Partenaires de l'association */
 
 .partners {
@@ -1503,6 +1519,7 @@ html:has(.header__nav:popover-open) {
     height: 54px;
     object-fit: contain;
 }
+
 /* ChatGPT GPT-6.2 — Prompt : "ok cest fait"
    Aide à la compréhension du positionnement
    de la galerie agrandie — ticket #3. */
@@ -1561,6 +1578,7 @@ html:has(.header__nav:popover-open) {
     font-weight: 700;
     text-align: center;
 }
+
 /* Bouton de fermeture */
 
 .lightbox__close {
@@ -1611,6 +1629,7 @@ html:has(.header__nav:popover-open) {
 .lightbox button:focus-visible {
     outline-color: var(--accent-secondaire);
 }
+
 /* Ouverture des photographies */
 
 .lightbox-trigger {
@@ -1638,6 +1657,7 @@ html:has(.header__nav:popover-open) {
 html:has(.lightbox[open]) {
     overflow: hidden;
 }
+
 /* Page Mentions légales */
 
 .legal-page {
@@ -1646,6 +1666,7 @@ html:has(.lightbox[open]) {
     gap: var(--espace-24);
     padding: var(--espace-16) var(--espace-20) var(--espace-32);
 }
+
 .legal-page .page-title {
     font-size: var(--taille-hero);
     font-weight: 800;
@@ -1677,4 +1698,96 @@ html:has(.lightbox[open]) {
     gap: var(--espace-8);
     margin: 0;
     padding-left: var(--espace-20);
+}
+
+/* Page 404 — mobile first */
+
+.error-page {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--espace-24);
+    padding: var(--espace-32) var(--espace-20);
+}
+
+.error-message {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-12);
+    width: 100%;
+    padding: var(--espace-24) var(--espace-20);
+    background-color: var(--texte);
+    color: var(--surface);
+}
+
+.error-message__code {
+    font-family: var(--police-titre);
+    font-size: var(--taille-hero);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    color: var(--accent-secondaire);
+}
+
+.error-message__title {
+    font-size: var(--taille-h1);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+}
+
+/* Retour à l'accueil */
+
+.error-page__link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    padding: var(--espace-12) var(--espace-20);
+    border: var(--bordure-epaisse) solid var(--texte);
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+}
+
+/* Formulaire de recherche */
+
+.search-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espace-12);
+    width: 100%;
+    padding: var(--espace-20);
+    background-color: var(--surface-secondaire);
+}
+
+.search-form__title {
+    letter-spacing: -0.01em;
+}
+
+.search-form label {
+    font-weight: 700;
+}
+
+.search-form__field {
+    display: flex;
+    align-items: center;
+    gap: var(--espace-8);
+    min-height: 48px;
+    padding: 0 var(--espace-12);
+    border: var(--bordure-epaisse) solid var(--texte-secondaire);
+    background-color: var(--surface);
+}
+
+.search-form__field img {
+    flex-shrink: 0;
+}
+
+.search-form__field input {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    padding: 0;
+    border: none;
+    background-color: transparent;
+    font-size: var(--taille-petit-texte);
 }

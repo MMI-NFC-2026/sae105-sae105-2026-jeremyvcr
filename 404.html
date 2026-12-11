@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/medias/logos/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dévers — Page introuvable</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/src/js/recherche.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a class="header__logo" href="/index.html">
+            <img src="/medias/logos/logo-devers-header.svg" alt="Dévers — Accueil">
+        </a>
+
+        <button class="header__burger" type="button" popovertarget="menu" aria-label="Ouvrir le menu">
+            <img src="/medias/icones/menu.svg" alt="" width="24" height="24">
+        </button>
+
+        <nav class="header__nav" id="menu" popover aria-label="Navigation principale">
+
+            <button class="header__close" type="button" popovertarget="menu" popovertargetaction="hide">
+                Fermer
+            </button>
+
+            <ul class="header__list">
+                <li><a href="/index.html">Accueil</a></li>
+                <li><a href="/cours.html">Les cours</a></li>
+                <li><a href="/l-association.html">L’association</a></li>
+                <li><a href="/contact.html">Contact</a></li>
+                <li><a href="/mentions-legales.html">Mentions légales</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main class="error-page">
+        <section class="error-message">
+            <p class="error-message__code">404</p>
+
+            <h1 class="error-message__title">La page a décroché.</h1>
+
+            <p class="error-message__description">
+                La page que vous cherchez n’existe pas ou a été déplacée.
+            </p>
+        </section>
+
+        <a class="error-page__link" href="/index.html">
+            Retour à l’accueil
+        </a>
+        <form class="search-form" role="search">
+            <h2 class="search-form__title">Rechercher sur le site</h2>
+
+            <label for="recherche">Que recherchez-vous ?</label>
+
+            <div class="search-form__field">
+                <img src="/medias/icones/recherche.svg" alt="" width="24" height="24">
+
+                <input type="search" id="recherche" name="q" placeholder="Un cours, un horaire…" required>
+            </div>
+
+            <button class="search-form__button" type="submit">
+                Rechercher
+                <img src="/medias/icones/fleche-blanche.svg" alt="" width="24" height="24">
+            </button>
+            <p class="search-form__status" role="status"></p>
+
+            <ul class="search-form__results"></ul>
+        </form>
+
+    </main>
+
+    <footer class="footer">
+
+        <a class="footer__logo" href="/index.html">
+            <img src="/medias/logos/logo-devers-footer.svg" alt="Dévers — Accueil">
+        </a>
+
+        <div class="footer__info">
+            <p class="footer__description">
+                Salle d’escalade associative
+            </p>
+
+            <address class="footer__address">
+                18 rue de la Halle, 25200 Grand-Charmont
+            </address>
+
+            <p class="footer__hours">
+                du lundi au vendredi, 17 h – 22 h · samedi et dimanche, 10 h – 19 h
+            </p>
+        </div>
+
+        <div class="footer__contact">
+            <a href="mailto:salut@devers-escalade.fr">
+                <img src="/medias/icones/courriel.svg" alt="" width="20" height="20">
+                salut@devers-escalade.fr
+            </a>
+
+            <a href="tel:+33353010077">
+                <img src="/medias/icones/telephone.svg" alt="" width="20" height="20">
+                03 53 01 00 77
+            </a>
+        </div>
+
+        <nav class="footer__nav" aria-label="Navigation de pied de page">
+            <ul class="footer__list">
+                <li><a href="/cours.html">Les cours</a></li>
+                <li><a href="/l-association.html">L’association</a></li>
+                <li><a href="/contact.html">Contact</a></li>
+                <li><a href="/mentions-legales.html">Mentions légales</a></li>
+            </ul>
+        </nav>
+
+        <p class="footer__copyright">
+            © 2027 Dévers — association loi 1901
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
